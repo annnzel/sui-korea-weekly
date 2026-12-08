@@ -4,7 +4,7 @@
 
 ## 처음 시작하는 팀원
 
-1. 이 **비공개 레포에 접근 권한**을 받은 뒤 컴퓨터에 clone합니다. GitHub 권한과 아래 Google 파일의 편집 권한은 각각 필요합니다.
+1. 이 공개 레포를 컴퓨터에 clone합니다. 레포를 읽는 데 GitHub 초대는 필요하지 않습니다. 아래 최종 Google 파일을 수정하려면 별도의 편집 권한이 필요합니다.
 
    ```sh
    git clone https://github.com/annnzel/sui-korea-weekly.git
@@ -12,7 +12,7 @@
    ```
 
 2. [시작 가이드](START_HERE.md)를 읽고 이번 주 X CSV, Telegram 통계 XLSX, 메인 채팅 export, 최신 KOL Results를 준비합니다. 원본 파일은 `input/` 아래 또는 레포 외부에 보관합니다.
-3. Codex/Claude Code 등에서 **clone한 폴더를 열고** 아래 요청을 입력합니다. 파일 첨부 방식의 AI라면 필요한 가이드와 이번 주 자료를 첨부합니다. 비공개 GitHub URL만 보내면 AI가 열지 못할 수 있습니다.
+3. Codex/Claude Code 등에서 **clone한 폴더를 열고** 아래 요청을 입력합니다. 파일 첨부 방식의 AI라면 필요한 가이드와 이번 주 자료를 첨부합니다. URL만으로 레포 전체를 읽지 못하는 AI에서는 clone 또는 파일 첨부 방식을 사용합니다.
 
    ```text
    이 레포의 AGENTS.md와 AI_PROMPT.md를 읽고 Sui Korea 위클리를 작성해줘.

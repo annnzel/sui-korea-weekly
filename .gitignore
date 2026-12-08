@@ -1,0 +1,29 @@
+# Local source data and generated evidence: never publish these with the guide.
+/input/
+/inputs/
+/output/
+/outputs/
+/data/
+/work/
+/tmp/
+ChatExport*/
+messages*.html
+*.csv
+*.xlsx
+*.xls
+*.json
+*.zip
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+credentials*
+token*
+*.pem
+*.key
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
